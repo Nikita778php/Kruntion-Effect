@@ -50,23 +50,20 @@
 
 ### 1. Классический «Сэндвич» (Стабильный режим)
 *Здесь мы видим, как магнитное поле ровно проходит сквозь водяную перегородку. Это базовая модель с КПД 81-83%.*
-**[<img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/30bb7119-b490-411a-9b20-9b1ddb71ec14" />
- №1: Цветной сэндвич, где розовая зона прошивает стенку]**
+[<img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/30bb7119-b490-411a-9b20-9b1ddb71ec14" />
 
 ### 2. Тороидальная геометрия (Замыкание поля)
 *В этой модели мы обхватили водяную трубу. Магнитное поле циркулирует вокруг воды, не выходя наружу. Это безопасный режим с усилением.*
-**[<img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/c54f606f-c435-4f14-bacd-1a5517421683" />
- №2: Тор, где поле закручивается кольцами вокруг центра]**
+[<img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/c54f606f-c435-4f14-bacd-1a5517421683" />
 
 ### 3. Экстремальный нагрев (Скин-эффект)
 *На высокой частоте (100 кГц) морская вода работает как экран. Поле выталкивается на поверхность, создавая зону высокого нагрева (фиолетовая зона).*
-**[<img width="1919" height="988" alt="image" src="https://github.com/user-attachments/assets/1cd83deb-8593-4bb2-b933-7b88f704daf7" />
- №3: Модель, где поле "сплющено" у стенки (было на 100 кГц)]**
+[<img width="1919" height="988" alt="image" src="https://github.com/user-attachments/assets/1cd83deb-8593-4bb2-b933-7b88f704daf7" />
 
 ### 4. Полное погружение (Активная среда)
 *Катушки полностью в воде. Видно, как поле «запутывается» в вихрях, создавая сложную картину токов Фуко.*
-**[<img width="1918" height="991" alt="image" src="https://github.com/user-attachments/assets/9d86575b-7848-4fbe-ae0e-51885a75ab63" />
- №4: Модель с погружением, где вихри и линии поля идут волнами]**
+<img width="1918" height="991" alt="image" src="https://github.com/user-attachments/assets/9d86575b-7848-4fbe-ae0e-51885a75ab63" />
+
 
 ---
 
